@@ -1,0 +1,12 @@
+node_modules/
+dist/
+mobile/dist/
+.expo/
+*.log
+
+.env
+.env.local
+.env.*.local
+mobile/.env
+mobile/.env.local
+~$*.xlsx

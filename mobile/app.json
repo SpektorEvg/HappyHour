@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "AfterWork Israel",
+    "slug": "afterwork-haifa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "afterworkhaifa",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow AfterWork Israel to use your precise location to find nearby Happy Hour deals."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "nearby-deals",
+          "color": "#ffb34e"
+        }
+      ]
+    ],
+    "ios": {
+      "bundleIdentifier": "com.afterworkhaifa.mobile",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.afterworkhaifa.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
